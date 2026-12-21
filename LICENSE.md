@@ -8,7 +8,7 @@ The kit means everything in this download that we wrote: the components, icons, 
 
 | | Kit | Pro | Ultra |
 | --- | --- | --- | --- |
-| Pieces | 2,337 | 4,669 | All 7,000 |
+| Pieces | 2,322 | 4,705 | All 7,000 |
 | The library page, examples and docs | Yes | Yes | Yes |
 | The jdle-icons skill | No | Yes | Yes |
 | The MCP server | No | Yes | Yes |

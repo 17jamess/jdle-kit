@@ -26,7 +26,7 @@ Every generated piece was rendered and checked for errors, blank frames, spills 
 | | Kit | Pro | Ultra |
 | --- | :---: | :---: | :---: |
 | Price, one payment | $29 | $59 | $99 |
-| Pieces | 2,337 | 4,669 | **All 7,000** |
+| Pieces | 2,322 | 4,705 | **All 7,000** |
 | The browsable library, examples and docs | ✓ | ✓ | ✓ |
 | jdle-icons skill: find, build or draw icons in the same style | | ✓ | ✓ |
 | MCP server: search and pull pieces from any MCP client | | ✓ | ✓ |
