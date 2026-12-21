@@ -23,18 +23,20 @@ Every generated piece was rendered and checked for errors, blank frames, spills 
 
 ## Editions
 
-| | Kit | Pro | Team |
+| | Kit | Pro | Ultra |
 | --- | :---: | :---: | :---: |
-| Price, one payment | $29 | $59 | $149 |
-| People | 1 | 1 | Up to 10 |
-| All 7,000 pieces and the browsable library | ✓ | ✓ | ✓ |
-| jdle-icons skill: find, build or draw icons in the same style | ✓ | ✓ | ✓ |
-| Starter examples and docs | ✓ | ✓ | ✓ |
-| **jdle-motion skill: one sentence in, a rendered 60 fps film out** | | ✓ | ✓ |
-| **MCP server: search and pull pieces from any MCP client** | | ✓ | ✓ |
-| **Motion recipes: kinetic type, springs, 3-D, camera, transitions** | | ✓ | ✓ |
+| Price, one payment | $29 | $59 | $99 |
+| Pieces | 2,337 | 4,669 | **All 7,000** |
+| The browsable library, examples and docs | ✓ | ✓ | ✓ |
+| jdle-icons skill: find, build or draw icons in the same style | | ✓ | ✓ |
+| MCP server: search and pull pieces from any MCP client | | ✓ | ✓ |
+| **jdle-motion skill: one sentence in, a rendered 60 fps film out** | | | ✓ |
+| Motion recipes: kinetic type, springs, 3-D, camera, transitions | | | ✓ |
+| Full, readable source | | | ✓ |
 | Client work | | ✓ | ✓ |
 | Updates through 1.x | ✓ | ✓ | ✓ |
+
+Kit is a third of each section (components, icons, backgrounds, characters, render styles and themes), Pro is two thirds, and Ultra is everything.
 
 **[See the editions](https://kit.jdle.link/#get)**
 
@@ -43,9 +45,7 @@ Every generated piece was rendered and checked for errors, blank frames, spills 
 A piece is one object with a `draw(ctx, t, theme, props)` function. A film is one function, `seek(t)`, that draws the frame at time `t`:
 
 ```js
-import { byId } from './kit/registry.js';
-import { THEMES } from './kit/theme.js';
-import { spring, SPR } from './kit/core.js';
+import { byId, THEMES, spring, SPR } from './kit/kit.min.js';
 
 const bg = byId['bg-mat-grid-160-0'], card = byId['crypto-swap'], th = THEMES.mat();
 
@@ -58,7 +58,7 @@ window.seek = t => {
 };
 ```
 
-Because no frame depends on the one before it, a renderer can draw frames in any order, in parallel, with real motion blur. With Pro, you can skip the code and ask your agent:
+Because no frame depends on the one before it, a renderer can draw frames in any order, in parallel, with real motion blur. With Ultra, you can skip the code and ask your agent:
 
 ```
 /jdle-motion make a 15 s reel: chatbot vs agent
@@ -67,7 +67,7 @@ Because no frame depends on the one before it, a renderer can draw frames in any
 ## Requirements
 
 - A current browser. 3-D pieces and the desk need WebGL; everything else is plain canvas 2D.
-- Node 20 or later for the MCP server and the renderer (Pro).
+- Node 20 or later for the MCP server (Pro and Ultra) and the film renderer (Ultra).
 - No build step, no framework, no account.
 
 ## Documentation

@@ -2,20 +2,23 @@
 
 Version 1.0. This licence is between you (the buyer, or the organisation the buyer acts for) and jdle.ai ("we"), the author of jdle kit ("the kit"). Buying or using the kit means you accept it.
 
-The kit means everything in this download that we wrote: the components, icons, backgrounds, characters, render-style presets, themes, the desk, the skills, the MCP server and recipes in Pro, the examples and the documentation. Fonts and libraries made by others are covered by their own licences, listed in THIRD-PARTY.md.
+The kit means everything in this download that we wrote: the components, icons, backgrounds, characters, render-style presets, themes, the desk, the skills, the MCP server and the recipes in the editions that include them, the examples and the documentation. Fonts and libraries made by others are covered by their own licences, listed in THIRD-PARTY.md.
 
 ## Which licence you have
 
-| | Kit | Pro | Team |
+| | Kit | Pro | Ultra |
 | --- | --- | --- | --- |
-| People who may use it | 1 | 1 | Up to 10 in one organisation |
+| Pieces | 2,337 | 4,669 | All 7,000 |
+| The library page, examples and docs | Yes | Yes | Yes |
+| The jdle-icons skill | No | Yes | Yes |
+| The MCP server | No | Yes | Yes |
+| The jdle-motion skill and the motion recipes | No | No | Yes |
+| The kit's full, readable source | No | No | Yes |
 | Your own projects, personal and commercial | Yes | Yes | Yes |
 | Work you make for clients | No | Yes | Yes |
-| The 7,000 pieces, the library page, the examples and the jdle-icons skill | Yes | Yes | Yes |
-| The jdle-motion skill, the MCP server and the motion recipes | No | Yes | Yes |
 | Updates within 1.x | Yes | Yes | Yes |
 
-Your receipt says which one you bought. Kit and Pro are separate downloads. You can upgrade by paying the difference.
+Your receipt says which edition you bought. Each edition is its own download. You can upgrade by paying the difference.
 
 ## What you may do
 
@@ -32,6 +35,7 @@ Your receipt says which one you bought. Kit and Pro are separate downloads. You 
 3. Let people outside your licence use the kit, for example by putting it in a shared or public repository or a team drive they can reach.
 4. Use the kit's code or pieces to train, fine-tune or evaluate a machine-learning model, or put them in a dataset.
 5. Claim the kit, or any unchanged piece of it, as your own work.
+6. Unlock, extract or rebuild pieces, skills or tools that your edition does not include.
 
 Rendered videos and images that you make with the kit are end products, not parts of the kit, and you may share them freely under the terms above.
 

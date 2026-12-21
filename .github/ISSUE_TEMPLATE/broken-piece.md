@@ -7,7 +7,7 @@ labels: bug
 
 **Piece id** (shown when you open it in the library):
 
-**Edition and version** (Kit, Pro or Team, and the version in CHANGELOG.md):
+**Edition and version** (Kit, Pro or Ultra, and the version in CHANGELOG.md):
 
 **Browser and device:**
 
